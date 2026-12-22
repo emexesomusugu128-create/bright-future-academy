@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Future Academy | Quality Education</title>
+    <meta name="description" content="Bright Future Academy provides quality education and a supportive learning environment for every student.">
+
+    <!-- Link preview (WhatsApp, Facebook). Replace with your real domain -->
+    <meta property="og:title" content="Bright Future Academy | Quality Education">
+    <meta property="og:description" content="Building Knowledge, Inspiring Excellence.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://www.yourdomain.com/building.jpg">
+
+    <link rel="icon" href="logo.png">
+
+    <style>
+        :root {
+            --navy: #0b1f3a;
+            --orange: #b85508;
+            --orange-light: #f28c28;
+            --light-blue: #dce8f5;
+        }
+
+        html { scroll-behavior: smooth; }
+
+        section { scroll-margin-top: 70px; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fb;
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--navy);
+            outline-offset: 3px;
+        }
+
+        /* Header */
+        header {
+            background-color: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .school-logo {
+            text-align: center;
+            padding: 15px;
+        }
+
+        .logo-img {
+            height: 90px;
+            width: auto;
+            margin-bottom: 5px;
+        }
+
+        .school-logo h1 {
+            color: white;
+            font-size: 28px;
+            margin: 5px 0;
+            letter-spacing: 2px;
+        }
+
+        .school-logo p {
+            color: var(--orange-light);
+            font-size: 14px;
+            margin: 5px 0;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: var(--orange);
+            padding: 18px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffe3c2;
+            text-decoration: underline;
+        }
+
+        nav a:focus-visible { outline-color: white; }
+
+        /* Hero */
+        .hero {
+            background-color: var(--light-blue);
+            text-align: center;
+            padding: 80px 20px;
+        }
+
+        .hero h2 {
+            color: var(--navy);
+            font-size: 36px;
+        }
+
+        .hero p { font-size: 18px; }
+
+        .school-image {
+            width: 80%;
+            max-width: 700px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-top: 25px;
+        }
+
+        .explore-button,
+        .contact-button {
+            display: inline-block;
+            background-color: var(--orange);
+            color: white;
+            text-decoration: none;
+            padding: 14px 25px;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .explore-button:hover,
+        .contact-button:hover {
+            background-color: var(--navy);
+        }
+
+        /* About */
+        #about {
+            background-color: white;
+            padding: 50px 20px;
+            text-align: center;
+            margin: 30px auto;
+            max-width: 900px;
+            border-radius: 10px;
+        }
+
+        #about h2 {
+            color: var(--navy);
+            font-size: 30px;
+        }
+
+        #about p {
+            color: #444;
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 750px;
+            margin: 15px auto;
+        }
+
+        /* Programs */
+        #programs {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        #programs h2 {
+            color: var(--navy);
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .programs-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .program-card {
+            background-color: white;
+            width: 250px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .program-card:hover { transform: translateY(-8px); }
+
+        .program-card h3 { color: var(--orange); }
+
+        .program-card p {
+            color: #444;
+            line-height: 1.6;
+        }
+
+        /* Gallery */
+        #gallery {
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        #gallery h2 {
+            color: var(--navy);
+            font-size: 30px;
+        }
+
+        .gallery-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .gallery-container figure {
+            margin: 0;
+            width: 280px;
+        }
+
+        .gallery-container img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .gallery-container figcaption {
+            color: var(--navy);
+            font-weight: bold;
+            margin-top: 8px;
+        }
+
+        /* Contact */
+        #contact {
+            background-color: var(--light-blue);
+            text-align: center;
+            padding: 50px 20px;
+            margin-top: 30px;
+        }
+
+        #contact h2 {
+            color: var(--navy);
+            font-size: 30px;
+        }
+
+        .contact-info {
+            margin: 25px 0;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--navy);
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Mobile (kept last so it overrides the rules above) */
+        @media (max-width: 600px) {
+            .logo-img { height: 70px; }
+
+            .school-logo h1 {
+                font-size: 20px;
+                letter-spacing: 1px;
+            }
+
+            .school-logo p { font-size: 12px; }
+
+            nav a {
+                display: inline-block;
+                margin: 8px;
+                font-size: 14px;
+            }
+
+            .hero { padding: 45px 15px; }
+
+            .hero h2 { font-size: 27px; }
+
+            .school-image {
+                width: 100%;
+                height: 220px;
+            }
+
+            .program-card { width: 85%; }
+
+            .gallery-container figure { width: 100%; max-width: 320px; }
+
+            #about,
+            #contact { padding: 35px 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="school-logo">
+            <img src="logo.png" alt="Bright Future Academy logo" class="logo-img">
+            <h1>BRIGHT FUTURE ACADEMY</h1>
+            <p>Building Knowledge, Inspiring Excellence</p>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#programs">Programs</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="hero" id="home">
+        <h2>Welcome to Bright Future Academy</h2>
+      <img src="school.png" alt="Bright Future Academy school building" class="school-image">
+
+        <p>
+            Empowering students with knowledge,
+            skills and confidence for a brighter future.
+        </p>
+
+        <a href="#programs" class="explore-button">Explore Our School</a>
+    </section>
+
+    <section id="about">
+        <h2>About Our School</h2>
+        <p>
+            Bright Future Academy is committed to providing
+            quality education in a safe and supportive
+            learning environment.
+        </p>
+        <p>
+            Our goal is to develop confident, responsible
+            and creative students who are prepared for
+            a successful future.
+        </p>
+    </section>
+
+    <section id="programs">
+        <h2>Our Academic Programs</h2>
+
+        <div class="programs-container">
+            <div class="program-card">
+                <h3>Early Childhood</h3>
+                <p>We provide a strong foundation for young learners through play and discovery.</p>
+            </div>
+
+            <div class="program-card">
+                <h3>Primary Education</h3>
+                <p>We help pupils develop knowledge, creativity and essential life skills.</p>
+            </div>
+
+            <div class="program-card">
+                <h3>Junior Secondary</h3>
+                <p>We prepare learners for future academic and personal success.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Our School Gallery</h2>
+        <p>Explore life and learning at Bright Future Academy.</p>
+
+       <div class="gallery-container">
+
+    <figure>
+        <img src="classroom.jpg" alt="A bright, well-equipped classroom" loading="lazy">
+        <figcaption>Our Classrooms</figcaption>
+    </figure>
+
+    <figure>
+        <img src="students.jpg" alt="Students learning together" loading="lazy">
+        <figcaption>Our Students</figcaption>
+    </figure>
+
+    <figure>
+        <img src="school-activities.jpg" alt="Students participating in school activities" loading="lazy">
+        <figcaption>School Activities</figcaption>
+    </figure>
+
+</div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <div class="contact-info">
+        <p><strong>Phone:</strong> +254 700 000 000</p>
+        <p><strong>Email:</strong> info@brightfutureacademy.com</p>
+        <p><strong>Location:</strong> Kenya</p>
+    </div>
+
+    <a href="https://wa.me/254700000000" class="contact-button">
+        Contact Us on WhatsApp
+    </a>
+</section>
+
+<footer>
+    <p>&copy; 2026 Bright Future Academy. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
